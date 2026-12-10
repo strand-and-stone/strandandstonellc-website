@@ -1,0 +1,25 @@
+# Strand & Stone LLC
+
+> Strand & Stone LLC is a boutique digital studio crafting unique digital experiences, established in 2013. It builds its own projects and offers creative and technical work to teams.
+
+The studio describes itself as small, with strategy, design and engineering under one roof. To get in touch, email hello@strandandstonellc.com.
+
+## Pages
+
+- [Home](https://www.strandandstonellc.com/): Studio name, "est. 2013", and the line "Crafting unique digital experiences."
+- [Projects](https://www.strandandstonellc.com/projects): The studio's catalogue of projects, each with a category, a year and a status.
+- [Services](https://www.strandandstonellc.com/services): How the studio helps teams, in five areas: clarity before pixels (naming the problem worth solving, the audience and the constraints); interfaces that respect attention (flows, systems and surfaces); a voice you can ship (identity, typography and visual language); from prototype to production (modern web and native stacks, performance, shipping and refining); and after the launch (iteration, hardening and small fixes).
+- [Contact](https://www.strandandstonellc.com/contact): Email hello@strandandstonellc.com about a project, a question, or to say hello.
+
+## Projects
+
+- [$WYD](https://thewyd.app/): Social networking, 2025, listed as live. One tap, one question ("WYD?"), with no typing and no read receipts.
+- [Real Authenticator](https://www.realauthenticator.app/): Security, 2025, listed as live. Gives you and your trusted contacts a private way to verify identity, aimed at AI voice cloning and deepfakes.
+- [Elfie Spot Finder](https://elfiespotfinder.com/): Lifestyle, 2025, listed as live. AI finds creative hiding spots for the elf so you can get to bed instead of thinking at midnight.
+- [SyncUpAlarm](https://syncupalarm.com/): Lifestyle, 2026, listed as live. Synced alarms for couples and close circles on iPhone. Available on the [App Store](https://apps.apple.com/us/app/syncup-partner-alarm-clock/id6760364103).
+
+## Optional
+
+- [Ethos](https://www.strandandstonellc.com/ethos): The studio's ethos page, linked from the main navigation.
+- [Privacy](https://www.strandandstonellc.com/privacy): Privacy policy, linked from the footer.
+- [Terms](https://www.strandandstonellc.com/terms): Terms, linked from the footer.
